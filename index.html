@@ -1,34 +1,20 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GIM Boards — 総合診療 × 総合内科 想定問題集</title>
-<meta name="description" content="総合診療・総合内科レベルの想定問題集。PubMed照合済みの一次文献ベースの深い解説つき。">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="fmboards_styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ねこちょっぷ</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co https://gim-boards.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/koma-sfx.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 <body>
-<div class="progress" id="pg"></div>
-<header><div class="bar">
-  <a href="" onclick="location.reload();return false;" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:inherit">
-    <span class="dot"></span><span class="b">GIM BOARDS</span>
-  </a>
-  <span class="r">総合診療 × 総合内科</span>
-  <span class="r" id="auth" style="margin-left:14px"></span>
-</div></header>
-<main>
-  <div id="home" class="screen active"></div>
-  <div id="quiz" class="screen"></div>
-  <div id="result" class="screen"></div>
-</main>
-<!-- Supabase 本体（CDN。グローバル window.supabase を作る） -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<!-- 認証と履歴保存の受け皿（新規） -->
-<script src="fmboards_store.js"></script>
-<!-- 既存 -->
-<script src="fmboards_data.js"></script>
-<script src="fmboards_app.js"></script>
+<main id="app"></main>
+<script src="config.js"></script>
+<script src="assets/app.js?v=13"></script>
 </body>
 </html>
